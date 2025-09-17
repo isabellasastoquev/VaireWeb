@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap");
+
+html {
+  box-sizing: border-box;
+  height: 100%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  background-color: rgb(255, 252, 243);
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#menu {
+  background-color: rgb(252, 224, 222);
+  padding: 10px 20px;
+  display: flex;
+  justify-content: flex-end;
+  width: 100vw;
+  font-size: 110%;
+}
+
+.elementMenu {
+  margin: 1em;
+}
+
+h2 {
+  font-family: "Petit Formal Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3em;
+  color: rgb(255, 255, 255);
+  position: absolute;
+  top: 1%;
+  left: 3%;
+  margin: 0;
+}
+
+#tituloPagina {
+  margin-top: 0.5em;
+  margin-bottom: 0;
+  font-family: "Petit Formal Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 6em;
+}
+
+#tituloPagina:hover{
+  color: rgb(240, 105, 144);
+}
+
+.foto {
+ width: 30vw;
+    margin-top: 15px;
+    margin: 1em;
+}
+
+img {
+    float: left;
+    width:  100px;
+    height: 250px;
+    object-fit: cover;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(240, 105, 144);
+}
+
+#fotosaesthetics {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+p {
+  font-size: 1.5em;
+  color: black;
+}

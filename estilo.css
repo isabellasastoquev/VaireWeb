@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap");
+
+
+html {
+  box-sizing: border-box;
+  height: 100%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  background-color: rgb(255, 252, 243);
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#menu {
+  background-color: rgb(252, 224, 222);
+  padding: 10px 20px;
+  display: flex;
+  justify-content: flex-end;
+  width: 100vw;
+  font-size: 110%;
+}
+
+.elementMenu {
+  margin: 1em;
+}
+
+
+#tituloPagina {
+  margin-top: 0.5em;
+  margin-bottom: 0;
+  font-family: "Petit Formal Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 8em;
+  color: rgb(255, 252, 243);
+}
+
+#tituloPagina:hover{
+  color: rgb(240, 105, 144);
+}
+
+#foto {
+ height: 500px;
+ width: 600px;
+ margin-top: 15px;
+}
+
+p {
+  color: rgb(255, 252, 243);
+  font-size: 1.5em;
+}
+
+a {
+text-decoration: none;
+  color: rgb(240, 105, 144);
+}
+
+#video {
+  width: 100vw;
+
+}
+
+#vairelogo {
+  position: absolute;
+  top: 40%;
+}
